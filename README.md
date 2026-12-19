@@ -1,3 +1,4 @@
+**Note: A new version with FHSS support is in preparation. I will release the code once its reliability has been verified in the field.**
 ## Surface 2 channel RC transmitter
 Hardware includes nRF24L01+ transceiver and ATmega328P processor with an OLED screen.
 
